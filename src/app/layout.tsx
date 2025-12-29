@@ -1,3 +1,5 @@
+import './globals.css';
+
 export const metadata = {
   title: 'My next aplication',
   description: 'Welcome to my personal next aplication website.',
